@@ -70,7 +70,7 @@
     <string name="QRLoginStep3">Apunta con tu teléfono a esta pantalla para confirmar el inicio de sesión</string>
     <string name="QRLoginSubtitle">Abre Telegram en otro dispositivo y escanea este código QR para iniciar sesión en tu cuenta.</string>
     <string name="QRLoginTitle">Iniciar sesión con código QR</string>
-    <string name="AppNameFdroid">Forkgram</string>
+    <string name="AppNameFdroid">TG You</string>
     <string name="GoToTags">Chats de GoTo: %1$s</string>
     <string name="GoToNotFound">No se encontró un chat de GoTo para #%1$s (%2$s)</string>
     <string name="GoToAmbiguous">La etiqueta #%1$s coincide con varios chats: %2$s</string>
@@ -287,8 +287,8 @@
     <string name="LinkReplacementReplaceWith">Reemplazar con</string>
     <string name="LinkReplacementInvalid">Expresión no válida</string>
     <string name="LinkReplacedOnPaste">Enlace reemplazado</string>
-    <string name="AppName">Fork Client</string>
-    <string name="AppNameBeta">Fork Client</string>
+    <string name="AppName">TG You</string>
+    <string name="AppNameBeta">TG You Beta</string>
     <string name="LanguageName">Español</string>
     <string name="English">Inglés</string>
     <string name="LanguageNameInEnglish">Spanish</string>

@@ -56,7 +56,7 @@
     <string name="QRLoginStep3">Наведите телефон на этот экран, чтобы подтвердить вход</string>
     <string name="QRLoginSubtitle">Откройте Telegram на другом устройстве и отсканируйте этот QR-код, чтобы войти в аккаунт.</string>
     <string name="QRLoginTitle">Вход по QR-коду</string>
-    <string name="AppNameFdroid">Forkgram</string>
+    <string name="AppNameFdroid">TG You</string>
     <string name="GoToTags">Чаты GoTo: %1$s</string>
     <string name="GoToNotFound">Чат GoTo не найден для #%1$s (%2$s)</string>
     <string name="GoToAmbiguous">Тег #%1$s подходит нескольким чатам: %2$s</string>
@@ -288,8 +288,8 @@
     <string name="ForkSettingsLockChangeCode">Изменить код</string>
     <string name="ForkSettingsLockRemoveCode">Удалить код</string>
     <string name="ForkSettingsLockRemoveCodeConfirm">Настройки Fork Client будут открываться без кода.</string>
-    <string name="AppName">Fork Client</string>
-    <string name="AppNameBeta">Fork Client</string>
+    <string name="AppName">TG You</string>
+    <string name="AppNameBeta">TG You Beta</string>
     <string name="LanguageName">Русский</string>
     <string name="English">Английский</string>
     <string name="LanguageNameInEnglish">Russian</string>

@@ -3817,6 +3817,14 @@ public class Theme {
             themeInfo.sortIndex = 7;
             themes.add(themeInfo);
             themesDict.put("Monet Dark", themeInfo);
+
+            ThemeInfo monetLight = themesDict.get("Monet Light");
+            ThemeInfo monetDark = themesDict.get("Monet Dark");
+            if (monetLight != null && monetDark != null) {
+                defaultTheme = monetLight;
+                currentDayTheme = monetLight;
+                currentNightTheme = monetDark;
+            }
         }
 
         String themesString = themeConfig.getString("themes2", null);

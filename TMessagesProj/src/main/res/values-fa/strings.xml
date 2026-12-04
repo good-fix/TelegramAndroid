@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--FORK CLIENT-->
-    <string name="AppNameFdroid">Forkgram</string>
+    <string name="AppNameFdroid">TG You</string>
     <string name="GoToTags">چت‌های GoTo: %1$s</string>
     <string name="GoToNotFound">هیچ چت GoTo برای #%1$s (%2$s) یافت نشد</string>
     <string name="GoToAmbiguous">تگ #%1$s با چندین چت مطابقت دارد: %2$s</string>

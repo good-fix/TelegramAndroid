@@ -58,11 +58,19 @@ jobs:
             printf '\nCHECK_UPDATES=0\n'
             printf 'USER_REPO=%s\n' "$GITHUB_REPOSITORY"
             printf 'org.gradle.workers.max=1\n'
+            printf 'systemProp.org.gradle.internal.repository.max.retries=5\n'
+            printf 'systemProp.org.gradle.internal.repository.initial.backoff=1500\n'
             printf 'APP_ID=%s\nAPP_HASH=%s\n' "${APP_ID:-0}" "${APP_HASH:-0}"
           } >> gradle.properties
 
       - name: Build debug APK
-        run: ./gradlew :TMessagesProj_App:assembleAfatDebug --stacktrace
+        run: |
+          for attempt in 1 2 3; do
+            ./gradlew :TMessagesProj_App:assembleAfatDebug --stacktrace && exit 0
+            echo "Gradle attempt $attempt failed; retrying after backoff..."
+            sleep $((attempt * 60))
+          done
+          exit 1
 
       - name: Show APK
         run: ls -lh TMessagesProj_App/build/outputs/apk/afat/debug/

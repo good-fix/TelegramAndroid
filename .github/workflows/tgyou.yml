@@ -66,7 +66,7 @@ jobs:
       - name: Build debug APK
         run: |
           for attempt in 1 2 3; do
-            ./gradlew :TMessagesProj_App:assembleAfatDebug --stacktrace && exit 0
+            ./gradlew :TMessagesProj_App:assembleAfatDebug --stacktrace --init-script .github/gradle/ci-mirror.init.gradle && exit 0
             echo "Gradle attempt $attempt failed; retrying after backoff..."
             sleep $((attempt * 60))
           done

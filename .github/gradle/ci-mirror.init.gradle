@@ -1,0 +1,22 @@
+// GitHub-hosted runners can hit Maven Central 429s while resolving the Kotlin
+// Gradle plugin. Prefer Google's Maven Central mirror for all repositories.
+
+def mirrorUrl = 'https://maven-central.storage-download.googleapis.com/maven2/'
+
+beforeSettings { settings ->
+    settings.pluginManagement.repositories {
+        maven { url mirrorUrl }
+    }
+    settings.dependencyResolutionManagement.repositories {
+        maven { url mirrorUrl }
+    }
+}
+
+gradle.beforeProject { project ->
+    project.buildscript.repositories {
+        maven { url mirrorUrl }
+    }
+    project.repositories {
+        maven { url mirrorUrl }
+    }
+}
